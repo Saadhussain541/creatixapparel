@@ -38,6 +38,5 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/deploym
 =======
 # creatixapparel
 
-Creatix Apparel - Next.js E-commerce Website
 
 >>>>>>> e84d4af7504074a48ede4ed39f8602a7429bb54b
